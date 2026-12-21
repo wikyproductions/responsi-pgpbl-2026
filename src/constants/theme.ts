@@ -7,59 +7,43 @@ import '@/global.css';
 
 import { Platform } from 'react-native';
 
-export const Colors = {
-  light: {
-    text: '#000000',
-    background: '#ffffff',
-    backgroundElement: '#F0F0F3',
-    backgroundSelected: '#E0E1E6',
-    textSecondary: '#60646C',
-  },
-  dark: {
-    text: '#ffffff',
-    background: '#000000',
-    backgroundElement: '#212225',
-    backgroundSelected: '#2E3135',
-    textSecondary: '#B0B4BA',
-  },
-} as const;
+export const COLORS = {
+  primary: '#1B4332',
+  secondary: '#2D6A4F',
+  accent: '#E9C46A',
+  accentSoft: '#FDF3D7',
+  accentBorder: '#E5C675',
+  background: '#F8F9FA',
+  surface: '#FFFFFF',
+  textPrimary: '#212529',
+  textSecondary: '#5C646B',
+  textMuted: '#868E96',
+  border: '#C9D1CE',
+  borderLight: '#E3E8E6',
+  danger: '#B42318',
+  dangerBg: '#FEF3F2',
+  dangerBorder: '#F5C2C0',
+  statusMenunggu: '#E63946',
+  statusDiproses: '#F4A261',
+  statusSelesai: '#2A9D8F',
+  statusDitolak: '#6C757D',
+}
 
-export type ThemeColor = keyof typeof Colors.light & keyof typeof Colors.dark;
+export const FONTS = {
+  displayBold: 'BricolageGrotesque_700Bold',
+  bodyRegular: 'PlusJakartaSans_400Regular',
+  bodyMedium: 'PlusJakartaSans_500Medium',
+  bodySemiBold: 'PlusJakartaSans_600SemiBold',
+  bodyBold: 'PlusJakartaSans_700Bold',
+}
 
-export const Fonts = Platform.select({
-  ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
-    sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
-    serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
-    rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
-    mono: 'ui-monospace',
-  },
-  default: {
-    sans: 'normal',
-    serif: 'serif',
-    rounded: 'normal',
-    mono: 'monospace',
-  },
-  web: {
-    sans: 'var(--font-display)',
-    serif: 'var(--font-serif)',
-    rounded: 'var(--font-rounded)',
-    mono: 'var(--font-mono)',
-  },
-});
-
-export const Spacing = {
-  half: 2,
-  one: 4,
-  two: 8,
-  three: 16,
-  four: 24,
-  five: 32,
-  six: 64,
-} as const;
-
-export const BottomTabInset = Platform.select({ ios: 50, android: 80 }) ?? 0;
-export const MaxContentWidth = 800;
+export const LAYOUT = {
+  screenPaddingX: 16,
+  buttonHeight: 48,
+  inputHeight: 48,
+  minTouchSize: 44,
+  radiusSm: 8,
+  radiusMd: 12,
+  radiusLg: 16,
+  radiusPill: 999,
+}
